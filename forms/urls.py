@@ -16,8 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from formsApp import views
 
 urlpatterns = [
-    path("", include("formsApp.urls")),
-    path('admin/', admin.site.urls),
+    path("", views.index, name="index"),
+    path("login", views.login, name="login"),
 ]
